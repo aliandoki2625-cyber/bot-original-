@@ -1,0 +1,122 @@
+[
+  {
+    "id": "p1",
+    "nombre": "Soporte para móvil",
+    "creditos": 2500,
+    "emoji": "📱",
+    "link": "https://s.click.aliexpress.com/e/_mobile_stand",
+    "descripcion": "Soporte ajustable universal para todo tipo de móviles. Ideal para el escritorio o cama."
+  },
+  {
+    "id": "p2",
+    "nombre": "Funda Antigolpes Premium",
+    "creditos": 3000,
+    "emoji": "🛡️",
+    "link": "https://s.click.aliexpress.com/e/_funda_case",
+    "descripcion": "Funda resistente a golpes y caídas. Compatible con la mayoría de modelos."
+  },
+  {
+    "id": "p3",
+    "nombre": "Cable USB-C 2m Trenzado",
+    "creditos": 4000,
+    "emoji": "🔌",
+    "link": "https://s.click.aliexpress.com/e/_usb_cable",
+    "descripcion": "Cable USB-C de 2 metros, nylon trenzado, carga rápida 60W."
+  },
+  {
+    "id": "p4",
+    "nombre": "Cargador Inalámbrico 15W",
+    "creditos": 8000,
+    "emoji": "⚡",
+    "link": "https://s.click.aliexpress.com/e/_wireless_charger",
+    "descripcion": "Carga rápida inalámbrica Qi 15W. Compatible con iPhone y Android."
+  },
+  {
+    "id": "p5",
+    "nombre": "Lámpara LED Escritorio RGB",
+    "creditos": 10000,
+    "emoji": "💡",
+    "link": "https://s.click.aliexpress.com/e/_led_lamp",
+    "descripcion": "Lámpara LED con 16 colores RGB, control táctil y USB. Perfecta para gaming."
+  },
+  {
+    "id": "p6",
+    "nombre": "Altavoz Bluetooth Portátil",
+    "creditos": 12000,
+    "emoji": "🔊",
+    "link": "https://s.click.aliexpress.com/e/_bt_speaker",
+    "descripcion": "Altavoz resistente al agua IPX5, 10h batería, sonido 360°."
+  },
+  {
+    "id": "p7",
+    "nombre": "Auriculares BT Pro Noise",
+    "creditos": 15000,
+    "emoji": "🎧",
+    "link": "https://s.click.aliexpress.com/e/_headphones",
+    "descripcion": "Auriculares Bluetooth con cancelación de ruido, 30h autonomía."
+  },
+  {
+    "id": "p8",
+    "nombre": "Mouse Gaming Ergonómico",
+    "creditos": 18000,
+    "emoji": "🖱️",
+    "link": "https://s.click.aliexpress.com/e/_gaming_mouse",
+    "descripcion": "Mouse gaming 6400 DPI, 7 botones programables, retroiluminado RGB."
+  },
+  {
+    "id": "p9",
+    "nombre": "Teclado Mecánico Compacto",
+    "creditos": 20000,
+    "emoji": "⌨️",
+    "link": "https://s.click.aliexpress.com/e/_mech_keyboard",
+    "descripcion": "Teclado mecánico 60%, switches rojos, RGB, compatible Win/Mac."
+  },
+  {
+    "id": "p10",
+    "nombre": "Smartwatch Fitness Pro",
+    "creditos": 25000,
+    "emoji": "⌚",
+    "link": "https://s.click.aliexpress.com/e/_smartwatch",
+    "descripcion": "Smartwatch con GPS, monitor cardiaco, SpO2, resistente al agua 5ATM."
+  },
+  {
+    "id": "p11",
+    "nombre": "Anillo de Luz para Selfies",
+    "creditos": 5000,
+    "emoji": "💫",
+    "link": "https://s.click.aliexpress.com/e/_ring_light",
+    "descripcion": "Ring light 26cm con trípode, 3 modos de color, ideal para streaming y fotos."
+  },
+  {
+    "id": "p12",
+    "nombre": "Webcam Full HD 1080p",
+    "creditos": 14000,
+    "emoji": "📷",
+    "link": "https://s.click.aliexpress.com/e/_webcam_hd",
+    "descripcion": "Webcam 1080p con micrófono integrado, autofoco, plug & play."
+  },
+  {
+    "id": "p13",
+    "nombre": "Silla Gamer Ergonómica",
+    "creditos": 45000,
+    "emoji": "🪑",
+    "link": "https://s.click.aliexpress.com/e/_gamer_chair",
+    "descripcion": "Silla gaming con soporte lumbar, reclinable 150°, reposabrazos ajustables."
+  },
+  {
+    "id": "p14",
+    "nombre": "Mini PC Portátil",
+    "creditos": 80000,
+    "emoji": "💻",
+    "link": "https://s.click.aliexpress.com/e/_mini_pc",
+    "descripcion": "Mini PC Intel, 8GB RAM, 256GB SSD, Windows 11, ideal para ofimática."
+  },
+  {
+    "id": "p15",
+    "nombre": "Controlador Gamepad",
+    "creditos": 9000,
+    "emoji": "🎮",
+    "link": "https://s.click.aliexpress.com/e/_gamepad",
+    "descripcion": "Gamepad inalámbrico compatible con PC, Android, iOS y Smart TV."
+  }
+]

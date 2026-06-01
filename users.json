@@ -1,0 +1,89 @@
+{
+  "6369622794": {
+    "credits": 6351,
+    "referrals": [
+      "5991108900"
+    ],
+    "ref_by": null,
+    "inversiones": [
+      {
+        "usdt": 10.0,
+        "plan": "basico",
+        "estado": "activa",
+        "inicio": "2026-05-24T06:48:56.014729",
+        "ganancia_acumulada": 0.0
+      },
+      {
+        "usdt": 1000.0,
+        "plan": "diamante",
+        "estado": "activa",
+        "inicio": "2026-05-24T10:21:42.153631",
+        "ganancia_acumulada": 0.0
+      }
+    ],
+    "total_invertido_usdt": 1010.0,
+    "total_ganado_usdt": 0.0,
+    "total_retirado_usdt": 0.0,
+    "mine_count": 51,
+    "mine_hoy": 24,
+    "mine_fecha": "2026-05-25",
+    "games_played": 17,
+    "games_won": 6,
+    "pedidos_drop": [
+      {
+        "id": "PED27941779605490",
+        "producto": "Soporte para móvil",
+        "creditos": 2500,
+        "estado": "pendiente",
+        "fecha": "2026-05-24T06:51:30.490330"
+      }
+    ],
+    "retiros_pendientes": [],
+    "registro": "2026-05-24T06:43:47.587198",
+    "nombre": "Alian👑",
+    "idioma": "ES",
+    "saldo_usdt": 0.0,
+    "tickets_dorados": 0,
+    "multiplicador": 2,
+    "mult_expira": "2026-05-26T20:27:10.107200",
+    "ultimo_reclamo": "2026-05-26T19:26:54.846174",
+    "cr_minados_hoy": 120,
+    "cr_fecha_hoy": "2026-05-26",
+    "cr_minados_mes": 229,
+    "mes_minado": "2026-05",
+    "giro_gratis_fecha": "2026-05-26",
+    "misiones": {
+      "minar_1h": true,
+      "ruleta": true,
+      "visitar_tienda": true
+    },
+    "misiones_fecha": "2026-05-26",
+    "racha_dias": 1,
+    "racha_ultima": "2026-05-25",
+    "ia_consultas_hoy": 3,
+    "ia_fecha": "2026-05-26",
+    "ia_premium": false,
+    "ia_premium_expira": null,
+    "ref_100cr_pagados": [],
+    "cupones": []
+  },
+  "5991108900": {
+    "credits": 1021,
+    "referrals": [],
+    "ref_by": "6369622794",
+    "inversiones": [],
+    "total_invertido_usdt": 0.0,
+    "total_ganado_usdt": 0.0,
+    "total_retirado_usdt": 0.0,
+    "mine_count": 0,
+    "mine_hoy": 0,
+    "mine_fecha": "",
+    "games_played": 0,
+    "games_won": 0,
+    "pedidos_drop": [],
+    "retiros_pendientes": [],
+    "registro": "2026-05-24T22:26:12.337803",
+    "nombre": "Saily",
+    "idioma": "ES"
+  }
+}
